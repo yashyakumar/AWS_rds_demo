@@ -9,7 +9,7 @@ terraform {
     bucket         = "oracle-rds-tfstate-uniq"
     key            = "oracle-rds/terraform.tfstate"
     region         = "ap-south-1"
-    dynamodb_table = "terraform-lock"
+    use_lockfile = true
     encrypt        = true
   }
 }
