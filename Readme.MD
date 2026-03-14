@@ -40,3 +40,4 @@ Need to use multi-AZ for HA
 Need to take automated backups
 Need to restrict in private subnet
 Parameter group customization
+Need to use enterprise edition
