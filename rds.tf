@@ -1,6 +1,6 @@
 resource "aws_db_instance" "oracle_rds" {
     
-  instance_class = "db.t3.micro"
+  instance_class = "db.t3.medium"
   engine = "oracle-se2"
   engine_version = "19.0.0.0.ru-2025-10.rur-2025-10.r1"
   allocated_storage = 30
