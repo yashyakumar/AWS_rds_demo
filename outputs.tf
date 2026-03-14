@@ -15,5 +15,5 @@ output "vpc_id" {
 
 output "db_subnet_group" {
   description = "DB subnet group name"
-  value       = aws_db_subnet_group.oracle_main_vpc.rds_subnet_grp.name
+  value       = aws_db_subnet_group.rds_subnet_grp.name
 }

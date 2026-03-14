@@ -38,3 +38,10 @@ resource "aws_db_subnet_group" "rds_subnet_grp" {
 
   
 }
+resource "aws_internet_gateway" "gw" {
+  vpc_id = aws_vpc.oracle_main_vpc.id
+
+  tags = {
+    Name = "oracle_rds"
+  }
+}

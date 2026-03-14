@@ -12,7 +12,7 @@ resource "aws_vpc_security_group_ingress_rule" "oracle_rds_inbound" {
     from_port = 1521
     security_group_id = aws_security_group.oracle_rds_sg.id
     ip_protocol = "tcp"
-    cidr_ipv4 = "0.0.0.0/0"
+    cidr_ipv4 = "103.120.51.21/32"
     
 
 tags = {
